@@ -1,5 +1,5 @@
 config file Example
-
+````
 {
   "emailHost": "smtp.qq.com",
   "emailUser": "example@gmail.com",
@@ -8,3 +8,4 @@ config file Example
   "initialAdminEmail":"admin@gmail.com",
   "mode":"production"
 }
+`````
